@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "capstone-movie",
   "private": true,
   "version": "0.0.0",
@@ -31,5 +32,19 @@
     "tailwindcss": "^4.3.3",
     "typescript": "~6.0.2",
     "vite": "^8.1.1"
+=======
+  "name": "capstone-sass",
+  "version": "1.0.0",
+  "description": "Capstone Project - JS, SASS, HTML & CSS",
+  "main": "app/controllers/customerController.js",
+  "scripts": {
+    "sass:build": "sass assets/sass/main.scss assets/css/main.css --no-source-map",
+    "sass:watch": "sass --watch assets/sass/main.scss assets/css/main.css --no-source-map",
+    "start": "lite-server"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1",
+    "sass": "^1.72.0"
+>>>>>>> 1b4cfa309ec3c0ea20a76ce025f41e75ed270c7e
   }
 }
